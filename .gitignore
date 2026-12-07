@@ -46,6 +46,11 @@ yarn-error.log*
 
 # Kilo Code tooling (local agent workspace with its own node_modules)
 .kilo/
+.kilocode/
+
+# Local AI / MCP agent config (never commit credentials)
+.mcp.json
+.codex/
 
 # Web build output
 public/

@@ -1,0 +1,7 @@
+design/prototype/** linguist-documentation
+app/** linguist-vendored
+src/** linguist-vendored
+tests/** linguist-vendored
+__mocks__/** linguist-vendored
+scripts/** linguist-vendored
+*.js linguist-vendored
